@@ -1,1 +1,15 @@
-{"version":"0.0.0","notes":"No release published yet.","platforms":{}}
+{
+  "version": "0.2.2",
+  "notes": "Máy trực Zalo 0.2.2: chuyển kênh tự cập nhật sang GitHub appkiro.com; sửa lỗi vỏ app khi dựng cửa sổ trang chờ.",
+  "pub_date": "2026-12-03T07:22:43Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTDlHUDloL2kzdktlVWxYRFVpSWRuMXhuTWxqS29hNzMrb1VVYk1KbFpZN01YSlB5QkZmVjdkNjRsdERPd3FyenNKbDJhUnlZWmJUdUJud3RPK0tTdkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyNDk4CWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oKejFSZkwrdzZrQjZSUEUvQVpRek5aQkh5SDA1bmFrZlJwNFBmZHdrVXVwSWtmTEU0NldsakRSOG96c3lGTzJJZ3pUUUVSYkkrMVdjM2pmc3M1Z0ZMRHc9PQo=",
+      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.2/MayTrucZalo_0.2.2_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTDlHUDloL2kzdktlVWxYRFVpSWRuMXhuTWxqS29hNzMrb1VVYk1KbFpZN01YSlB5QkZmVjdkNjRsdERPd3FyenNKbDJhUnlZWmJUdUJud3RPK0tTdkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyNDk4CWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjJfdW5pdmVyc2FsLmFwcC50YXIuZ3oKejFSZkwrdzZrQjZSUEUvQVpRek5aQkh5SDA1bmFrZlJwNFBmZHdrVXVwSWtmTEU0NldsakRSOG96c3lGTzJJZ3pUUUVSYkkrMVdjM2pmc3M1Z0ZMRHc9PQo=",
+      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.2/MayTrucZalo_0.2.2_universal.app.tar.gz"
+    }
+  }
+}
