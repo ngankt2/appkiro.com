@@ -1,0 +1,37 @@
+# Máy trực Zalo (Zalo Dispatch Station)
+
+[App catalog](../README.md) · [Appkiro website](https://appkiro.com) · [Release and update guide](../../updates/README.md)
+
+Máy trực Zalo is the desktop station for the Trợ thủ xe ghép trip distribution service. Operators keep it running on an office computer: it signs in to the service's Zalo accounts, collects ride offers from the selected Zalo groups, and sends the confirmations and pickup details that drivers request from the mobile app.
+
+## Features
+
+- Registers the computer with the Trợ thủ xe ghép server and shows the connection status of each system.
+- Signs in to one or more Zalo accounts by QR code, each running in its own background process.
+- Lets operators choose which Zalo groups to collect ride offers from.
+- Sends driver requests and pickup-detail messages on behalf of the service, with a delivery log.
+- Shows groups, conversations, and an exportable activity log; backs up local data with encryption.
+- Starts at login, keeps running in the menu bar when its window is closed, and installs signed updates automatically.
+
+## Download and installation
+
+| Detail | Current release |
+| --- | --- |
+| Version | Not published yet |
+| Operating system | macOS 13 or later |
+| Architecture | Universal: Apple Silicon and Intel |
+| Signing | Apple Developer ID, notarized by Apple |
+
+Open the DMG, drag Máy trực Zalo into Applications, and launch the app. Quit any running copy from the menu bar icon (Thoát) before replacing it.
+
+## Updates
+
+The app checks for updates when it starts and every six hours, downloads signed updates, verifies them, and restarts itself. Updates are published on the stable channel [`updates/may-truc-zalo/latest.json`](../../updates/may-truc-zalo/latest.json) with release tags `may-truc-zalo-v<version>`.
+
+Version 0.2.1 and earlier check a different update address; install version 0.2.2 or later manually once to receive updates from this channel.
+
+## Release notes
+
+No release has been published on this channel yet.
+
+[Appkiro website](https://appkiro.com)

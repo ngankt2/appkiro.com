@@ -8,6 +8,7 @@ Explore Appkiro desktop apps, their features, and available downloads. Each app 
 | --- | --- | --- | --- |
 | [AgentProfiles](agentprofiles/README.md) | Manage Desktop and Terminal profiles and workspaces for separate accounts. | [1.0.34](https://github.com/ngankt2/appkiro.com/releases/tag/agentprofiles-v1.0.34) | macOS 11+, Apple Silicon and Intel |
 | [Kiwi Password](appkiro-password-manager/README.md) | Offline, open-source password manager with an encrypted vault on your device. | [1.0.32](https://github.com/ngankt2/kiwi-password-manager/releases/tag/v1.0.32) | macOS 13+, Apple Silicon and Intel |
+| [Máy trực Zalo](may-truc-zalo/README.md) | Desktop station that collects Zalo ride offers and sends driver requests for the Trợ thủ xe ghép service. | Not published yet | macOS 13+, Apple Silicon and Intel |
 
 Open an app's overview for its features, installation instructions, release notes, and versioned download links. Kiwi Password is signed with an Apple Developer ID and notarized by Apple. AgentProfiles packages use ad hoc signatures and have not been notarized.
 
