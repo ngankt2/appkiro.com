@@ -17,8 +17,8 @@ Máy trực Zalo is the desktop station for the Trợ thủ xe ghép trip distri
 
 | Detail | Current release |
 | --- | --- |
-| Version | [0.2.2](https://github.com/ngankt2/appkiro.com/releases/tag/may-truc-zalo-v0.2.2) |
-| Download | [MayTrucZalo_0.2.2_universal.dmg](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.2/MayTrucZalo_0.2.2_universal.dmg) |
+| Version | [0.2.3](https://github.com/ngankt2/appkiro.com/releases/tag/may-truc-zalo-v0.2.3) |
+| Download | [MayTrucZalo_0.2.3_universal.dmg](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.3/MayTrucZalo_0.2.3_universal.dmg) |
 | Operating system | macOS 13 or later |
 | Architecture | Universal: Apple Silicon and Intel |
 | Signing | Apple Developer ID, notarized by Apple |
@@ -33,6 +33,7 @@ Version 0.2.1 and earlier check a different update address; install version 0.2.
 
 ## Release notes
 
+- **0.2.3** (2026-12-03): cleaner startup screen that shows only the app icon and a single status line while connecting; the help FAQ is redesigned as a compact macOS-style list.
 - **0.2.2** (2026-12-03): first release on this channel. Updates now come from this repository; fixes a crash when the shell builds the waiting-page window.
 
 [Appkiro website](https://appkiro.com)
