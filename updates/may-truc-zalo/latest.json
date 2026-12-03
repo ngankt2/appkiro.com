@@ -1,15 +1,19 @@
 {
-  "version": "0.2.3",
-  "notes": "Máy trực Zalo 0.2.3: màn khởi động gọn gàng (không còn hiện chữ \"Đang kết nối\" lẫn khung trợ giúp trước khi vào app), mục Câu hỏi thường gặp trình bày lại theo phong cách macOS.",
-  "pub_date": "2026-12-03T09:12:06Z",
+  "version": "0.2.4",
+  "notes": "Máy trực Zalo 0.2.4: báo cập nhật thật to trong app (banner đầu cửa sổ + nút Cập nhật ngay, chấm Mới ở Cài đặt, huy hiệu Dock, menu khay); mục Cập nhật trong Cài đặt có nút Kiểm tra cập nhật; không bấm thì tự cập nhật sau 30 phút. Lần đầu có bản Windows.",
+  "pub_date": "2026-12-03T13:13:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTDBxeFJkS2Y1T0hia2dNSkNNN1Q0Sk9hcXhWS2FQL0wya0tDRDFIUWVUZnNlNnVKNCtmMWdQcW4rcUtyd05ZQ2hyNDE2cjk5QkN4ci84QjY3SmZvV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MDYzCWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjNfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeHFERkNBekR3dCt2eGw2REpLQUlyNi82ZElZc1U2RWVUWG1SdnBZd0NYK0tUblRSMVBhdm9tUWpjdzFXbHBNRmpNbUJ1V28zdzBtOSsvVVplUWdQQkE9PQo=",
-      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.3/MayTrucZalo_0.2.3_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTC9Xd0hNZmtWdlExNWM5Nk4wc2IrYWhKVHZ5c0pUMGJnVmJqQWwyVmkxQk5XNTJyUml1Zkh4cWFDamNCTmdLbndMQnp6dzYyUnQvUlRJSndIMkxBRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAzNTMxCWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeDlZSDd0NGFTaTEwb0pDLzlQWVk2bWV0UHpwUHcwZENmK1pMTlZOcEtkeENocWVYUlQ3R3cwMjJWMmRIZ3F2N05XVGpxajNXbzZPQ3prSXhQb2UzQVE9PQo=",
+      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.4/MayTrucZalo_0.2.4_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTDBxeFJkS2Y1T0hia2dNSkNNN1Q0Sk9hcXhWS2FQL0wya0tDRDFIUWVUZnNlNnVKNCtmMWdQcW4rcUtyd05ZQ2hyNDE2cjk5QkN4ci84QjY3SmZvV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MDYzCWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjNfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeHFERkNBekR3dCt2eGw2REpLQUlyNi82ZElZc1U2RWVUWG1SdnBZd0NYK0tUblRSMVBhdm9tUWpjdzFXbHBNRmpNbUJ1V28zdzBtOSsvVVplUWdQQkE9PQo=",
-      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.3/MayTrucZalo_0.2.3_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTC9Xd0hNZmtWdlExNWM5Nk4wc2IrYWhKVHZ5c0pUMGJnVmJqQWwyVmkxQk5XNTJyUml1Zkh4cWFDamNCTmdLbndMQnp6dzYyUnQvUlRJSndIMkxBRVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAzNTMxCWZpbGU6TWF5VHJ1Y1phbG9fMC4yLjRfdW5pdmVyc2FsLmFwcC50YXIuZ3oKeDlZSDd0NGFTaTEwb0pDLzlQWVk2bWV0UHpwUHcwZENmK1pMTlZOcEtkeENocWVYUlQ3R3cwMjJWMmRIZ3F2N05XVGpxajNXbzZPQ3prSXhQb2UzQVE9PQo=",
+      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.4/MayTrucZalo_0.2.4_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbVJtK0ZHNzJwTDIxUWVXZDU3cXlESWJHVW5nRmQ3UDhoWERkVnVlTHJUTnp1RW5DekQrMkV3Ukt1QUtNY2ErVFhIcWx5UmFBN2pIUW90cjZTUTMwYXVzZVpnbzFTR2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAzNDcxCWZpbGU6TcOheSB0cuG7sWMgWmFsb18wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKREZIbzdhUkRRSEF1MVdiZHdiaENwZmtMRnZrRVl1ZUVZc21pQWV0RG05WkJFM25BaFFSNlIvVnFkT2o1VUlTcEVEZ0VpN0wzM3lnYmhacGs3TlA1QkE9PQo=",
+      "url": "https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.4/MayTrucZalo_0.2.4_x64-setup.exe"
     }
   }
 }
