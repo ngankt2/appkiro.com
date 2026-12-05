@@ -17,9 +17,9 @@ Máy trực Zalo is the desktop station for the Trợ thủ xe ghép trip distri
 
 | Detail | Current release |
 | --- | --- |
-| Version | [0.2.4](https://github.com/ngankt2/appkiro.com/releases/tag/may-truc-zalo-v0.2.4) |
-| macOS download | [MayTrucZalo_0.2.4_universal.dmg](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.4/MayTrucZalo_0.2.4_universal.dmg) — macOS 13 or later, Universal (Apple Silicon and Intel), Apple Developer ID, notarized |
-| Windows download | [MayTrucZalo_0.2.4_x64-setup.exe](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.4/MayTrucZalo_0.2.4_x64-setup.exe) — Windows 10/11 x64, per-user installer (not Authenticode-signed yet) |
+| Version | [0.2.5](https://github.com/ngankt2/appkiro.com/releases/tag/may-truc-zalo-v0.2.5) |
+| macOS download | [MayTrucZalo_0.2.5_universal.dmg](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.5/MayTrucZalo_0.2.5_universal.dmg) — macOS 13 or later, Universal (Apple Silicon and Intel), Apple Developer ID, notarized |
+| Windows download | [MayTrucZalo_0.2.5_x64-setup.exe](https://github.com/ngankt2/appkiro.com/releases/download/may-truc-zalo-v0.2.5/MayTrucZalo_0.2.5_x64-setup.exe) — Windows 10/11 x64, per-user installer (not Authenticode-signed yet) |
 
 macOS: open the DMG, drag Máy trực Zalo into Applications, and launch the app. Quit any running copy from the menu bar icon (Thoát) before replacing it.
 
@@ -33,6 +33,7 @@ Version 0.2.1 and earlier check a different update address; install version 0.2.
 
 ## Release notes
 
+- **0.2.5** (2026-12-05): reports quoted replies in source groups so the server can remove ride offers that someone else already took from the resale list (and refund drivers when needed). Only the latest release is kept on GitHub; older releases were removed.
 - **0.2.4** (2026-12-03): very visible update notice (banner with Update now, Settings badge, Dock badge, tray menu item) and an Updates section in Settings; hourly checks with automatic install after 30 minutes; first Windows build.
 - **0.2.3** (2026-12-03): cleaner startup screen that shows only the app icon and a single status line while connecting; the help FAQ is redesigned as a compact macOS-style list.
 - **0.2.2** (2026-12-03): first release on this channel. Updates now come from this repository; fixes a crash when the shell builds the waiting-page window.
